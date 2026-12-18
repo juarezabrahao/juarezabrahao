@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Juarez Abrahão Mendes
 
-<!--
-**juarezabrahao/juarezabrahao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Software Engineer & founder of HiperSimples** — based in Campo Grande, Brazil.
 
-Here are some ideas to get you started:
+I have 30+ years of experience building business systems with **Delphi, Firebird and PostgreSQL**. As a solo developer, I built a complete ERP for supermarkets and retail, as well as systems for graphic production.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I've built
+
+- A complete ERP for supermarkets and retail, designed and built solo
+- Systems for graphic production
+- Long-lived business systems built on Delphi, Firebird and PostgreSQL
+
+## Current focus
+
+Modernizing business systems with APIs, cloud and AI automation — including AI agents — applied pragmatically to real operational problems.
+
+## Core stack
+
+- **Delphi**
+- **Firebird**
+- **PostgreSQL**
+- Currently focused on: APIs, cloud, AI agents and automation
+
+## Availability
+
+I have approximately **15 hours per week** available for international clients, particularly around legacy business systems and modernization.
+
+## Connect
+
+- LinkedIn: [Juarez Abrahão Mendes](https://www.linkedin.com/in/juarez-abrah%C3%A3o-mendes-4651183b/)
+- GitHub: [@juarezabrahao](https://github.com/juarezabrahao)
